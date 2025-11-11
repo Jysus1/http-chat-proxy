@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>HTTP Chat Client</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <h1>Chat (HTTP via Proxy)</h1>
+
+  <section>
+    <h2>Create Group</h2>
+    <input id="group-name" placeholder="group name" />
+    <input id="group-members" placeholder="members (comma separated)" />
+    <button id="btn-create">Create</button>
+    <pre id="out-create"></pre>
+  </section>
+
+  <section>
+    <h2>Send Message</h2>
+    <input id="from" placeholder="from (user)" />
+    <input id="to-user" placeholder="to user (optional)" />
+    <input id="to-group" placeholder="to group (optional)" />
+    <input id="text" placeholder="message text" />
+    <button id="btn-send">Send</button>
+    <pre id="out-send"></pre>
+  </section>
+
+  <section>
+    <h2>History</h2>
+    <input id="hist-user" placeholder="user (optional)" />
+    <input id="hist-group" placeholder="group (optional)" />
+    <button id="btn-history">Fetch</button>
+    <pre id="out-history"></pre>
+  </section>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
